@@ -4,7 +4,7 @@
 		"productName": "AMD Ryzen 7 7700x",
 		"productDescription": "CPU",
 		"productPrice": 290.00,
-		"productAmount": 1,
+		"productAmount": 6,
 		"productImgSrc": "./assets/images/foto-product-cpu.jpeg"
 	},
 	{
@@ -12,7 +12,7 @@
 		"productName": "Nvidia GeForce RTX 3060",
 		"productDescription": "GPU",
 		"productPrice": 329.00,
-		"productAmount": 1,
+		"productAmount": 9,
 		"productImgSrc": "./assets/images/foto-product-gpu.jpeg"
 	},
 	{
@@ -20,7 +20,7 @@
 		"productName": "Asrock B550M Pro4",
 		"productDescription": "Moederbord",
 		"productPrice": 120.00,
-		"productAmount": 1,
+		"productAmount": 19,
 		"productImgSrc": "./assets/images/foto-product-moederbord.jpeg"
 	},
 	{
@@ -28,7 +28,7 @@
 		"productName": "Seasonic Core GC ATX 3.1",
 		"productDescription": "PSU",
 		"productPrice": 108.90,
-		"productAmount": 1,
+		"productAmount": 16,
 		"productImgSrc": "./assets/images/foto-product-psu.jpeg"
 	},
 	{
@@ -36,7 +36,7 @@
 		"productName": "WD Black NVMe SSD",
 		"productDescription": "SSD",
 		"productPrice": 107.99,
-		"productAmount": 1,
+		"productAmount": 122,
 		"productImgSrc": "./assets/images/foto-product-ssd.jpeg"
 	},
 	{
@@ -44,7 +44,7 @@
 		"productName": "VENGEANCE® RGB 32GB (2x16GB)",
 		"productDescription": "RAM",
 		"productPrice": 429.99,
-		"productAmount": 1,
+		"productAmount": 15,
 		"productImgSrc": "./assets/images/foto-product-ram.jpeg"
 	}
 ]
